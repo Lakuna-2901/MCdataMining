@@ -1,7 +1,7 @@
 name: MCdataMining
 main: com.snowk.mcdm.mcdm
-version: 1.0
-api-version: 1.12
+version: ${project.version}
+api-version: '1.21'
 
 commands:
   dm:
