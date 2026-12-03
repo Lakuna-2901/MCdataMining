@@ -23,7 +23,7 @@ public class doAnalysis {
 		
 		List<Location> locationList = new ArrayList<Location>(); //for invoked by k-means
 		
-		if (label == "mob") {
+		if ("mob".equals(label)) {
 			sender.sendMessage("=====================================");
 	    	List<World> worlds = Bukkit.getWorlds();
 	    	Map<String, Integer> entityMap = new HashMap<String, Integer>();
@@ -56,7 +56,7 @@ public class doAnalysis {
 					entityMap.clear(); // clear for the next world
 	    		}
 	    	}
-		} else if (label == "drop") {
+		} else if ("drop".equals(label)) {
 			sender.sendMessage("=====================================");
 	    	List<World> worlds = Bukkit.getWorlds();
 	    	Map<String, Integer> entityMap = new HashMap<String, Integer>();
@@ -89,7 +89,7 @@ public class doAnalysis {
 					entityMap.clear(); // clear for the next world
 	    		} 
 	    	}
-		} else if (label == "tiles") {
+		} else if ("tiles".equals(label)) {
 			sender.sendMessage("=====================================");
 			List<World> worlds = Bukkit.getWorlds();
 			Map<String, Integer> tileMap = new HashMap<String, Integer>();
